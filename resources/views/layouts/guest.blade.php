@@ -205,6 +205,10 @@ src="https://www.facebook.com/tr?id=1927742851377054&ev=PageView&noscript=1"
                         <a class="dropdown-item" href="/childdevelopment#stc-collections">
                             STC Series
                         </a>
+
+                        <a class="dropdown-item" href="{{ route('books.index') }}#walk-in-stores">
+                            <i class="fa fa-map-marker-alt text-primary me-1"></i> Walk-In Stores (Kano)
+                        </a>
                     </div>
                 </div>
                 
@@ -395,6 +399,12 @@ src="https://www.facebook.com/tr?id=1927742851377054&ev=PageView&noscript=1"
                 <li>
                     <a href="/childdevelopment#stc-collections" class="text-light text-decoration-none">
                         <i class="fa fa-caret-right me-2"></i> STC Series
+                    </a>
+                </li>
+
+                <li>
+                    <a href="{{ route('books.index') }}#walk-in-stores" class="text-light text-decoration-none">
+                        <i class="fa fa-caret-right me-2"></i> Walk-In Stores (Kano)
                     </a>
                 </li>
             </ul>

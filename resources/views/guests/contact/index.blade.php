@@ -51,6 +51,50 @@
                     </div>
                 </div>
 
+                <!-- Walk-In Bookstores (Kano) -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <h5>Walk-In Bookstores (Kano)</h5>
+                    <p class="mb-4">Physical paperback copies of Bimbo Ilori's books can be purchased directly in person at our partner bookstores in Kano:</p>
+
+                    <!-- Store 1 -->
+                    <div class="p-3 rounded-4 mb-3" style="background: #FAF8FE; border: 1px solid #ECE5F8;">
+                        <div class="d-flex align-items-center justify-content-between mb-2">
+                            <h6 class="fw-bold mb-0 text-dark" style="color: #3F207F !important;">
+                                <i class="fa fa-book-reader me-1 text-primary"></i> James Nigeria Bookshop
+                            </h6>
+                            <span class="badge bg-primary text-white rounded-pill px-2 py-1 small" style="font-size: 0.7rem;">Kano</span>
+                        </div>
+                        <p class="text-secondary small mb-2 lh-base">
+                            83 Church Road, Fagge, Sabon Gari, Kano
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=83+Church+Road%2C+Fagge%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary rounded-pill px-3 py-1 small" style="font-size: 0.78rem;">
+                            <i class="fa fa-directions me-1"></i> Get Directions &rarr;
+                        </a>
+                    </div>
+
+                    <!-- Store 2 -->
+                    <div class="p-3 rounded-4 mb-3" style="background: #FDFBF7; border: 1px solid #EFE4CA;">
+                        <div class="d-flex align-items-center justify-content-between mb-2">
+                            <h6 class="fw-bold mb-0 text-dark" style="color: #92400E !important;">
+                                <i class="fa fa-store me-1 text-warning"></i> Challenge Bookshop
+                            </h6>
+                            <span class="badge bg-warning text-dark rounded-pill px-2 py-1 small" style="font-size: 0.7rem;">Kano</span>
+                        </div>
+                        <p class="text-secondary small mb-2 lh-base">
+                            27A Airport Rd, Sani Abacha Way, Sabon Gari, Kano 700213, Kano
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=27A+Airport+Rd%2C+Sani+Abacha+Way%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-warning text-dark rounded-pill px-3 py-1 small" style="font-size: 0.78rem;">
+                            <i class="fa fa-directions me-1"></i> Get Directions &rarr;
+                        </a>
+                    </div>
+
+                    <div class="mt-3">
+                        <a href="{{ route('books.index') }}#walk-in-stores" class="text-primary small text-decoration-none fw-semibold">
+                            <i class="fa fa-book-open me-1"></i> Explore complete books catalog &rarr;
+                        </a>
+                    </div>
+                </div>
+
                 <!-- Contact Form -->
                 <div class="col-lg-4 col-md-12 wow fadeInUp" data-wow-delay="0.5s">
                     @livewire('contact-form')

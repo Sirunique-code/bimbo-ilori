@@ -715,6 +715,9 @@
                         <span class="hero-badge-pill">
                             <i class="fa fa-gift text-warning"></i> Category Bundle Plans
                         </span>
+                        <a href="#walk-in-stores" class="hero-badge-pill text-white text-decoration-none">
+                            <i class="fa fa-map-marker-alt text-warning"></i> Walk-In Stores in Kano
+                        </a>
                     </div>
 
                     <h1 class="display-4 fw-bold text-white mb-3" style="line-height: 1.15;">
@@ -736,6 +739,9 @@
                         </a>
                         <a href="#bundle-showcase-section" class="btn btn-outline-light rounded-pill px-4 py-3 fw-semibold">
                             <i class="fa fa-gift me-2 text-warning"></i> View Category Bundles (10% Off)
+                        </a>
+                        <a href="#walk-in-stores" class="btn btn-outline-light rounded-pill px-4 py-3 fw-semibold">
+                            <i class="fa fa-store me-2 text-warning"></i> Kano Walk-In Stores
                         </a>
                     </div>
                 </div>
@@ -765,6 +771,9 @@
                 <button type="button" class="category-pill-btn special-bundle-pill" data-filter="bundles">
                     <i class="fa fa-gift"></i> 🎁 Category Bundles (12 Packs)
                 </button>
+                <a href="#walk-in-stores" class="category-pill-btn special-bundle-pill" style="background: linear-gradient(135deg, #F3E8FF 0%, #E9D5FF 100%); border-color: #C084FC; color: #581C87;">
+                    <i class="fa fa-store"></i> 📍 Walk-In Stores (Kano)
+                </a>
                 @foreach ($books as $category => $categoryBooks)
                     @php
                         $meta = $seriesMeta[$category] ?? null;
@@ -1107,6 +1116,16 @@
                                                                 </a>
                                                             </li>
                                                         @endif
+                                                        <li><hr class="dropdown-divider my-1"></li>
+                                                        <li>
+                                                            <a class="dropdown-item" href="#walk-in-stores">
+                                                                <i class="fa fa-map-marker-alt text-danger"></i>
+                                                                <div>
+                                                                    <strong>Walk-In Stores (Kano)</strong>
+                                                                    <small class="d-block text-muted">James &amp; Challenge Bookshops</small>
+                                                                </div>
+                                                            </a>
+                                                        </li>
                                                         @if(empty($book->bookpaystackdigital_link) && empty($book->bookpaystack_link) && empty($book->bookamazon_link) && empty($book->bookselar_link))
                                                             <li>
                                                                 <a class="dropdown-item text-muted" href="{{ route('books.show', $book->id) }}">
@@ -1132,6 +1151,134 @@
         </div>
     </div>
     <!-- MAIN BOOKS CONTENT END -->
+
+    <!-- WALK-IN STORES SECTION START -->
+    <div id="walk-in-stores" class="py-5" style="background: linear-gradient(180deg, #FFFFFF 0%, #F8F5FD 100%); border-top: 1px solid #ECE7F6;">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold text-uppercase mb-2 shadow-sm">
+                    <i class="fa fa-map-marker-alt me-1"></i> Physical Bookstores
+                </span>
+                <h2 class="display-6 fw-bold text-dark mb-2" style="color: #240E4A !important;">
+                    Walk-In Bookstores in Kano
+                </h2>
+                <p class="text-muted col-lg-8 mx-auto fs-6">
+                    Prefer to browse and purchase physical paperback copies in person? Bimbo Ilori's books are stocked and available at authorized walk-in bookstores in Kano, Nigeria.
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Store 1: James Nigeria Bookshop -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 p-lg-5 position-relative overflow-hidden" style="background: #FFFFFF; border: 1px solid #E8E2F4 !important;">
+                        <div class="position-absolute top-0 end-0 p-3">
+                            <span class="badge px-3 py-1 rounded-pill" style="background: rgba(63, 32, 127, 0.08); color: #3F207F; font-weight: 600;">
+                                <i class="fa fa-check-circle text-success me-1"></i> Authorized Stockist
+                            </span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="rounded-4 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 58px; height: 58px; background: linear-gradient(135deg, #3F207F 0%, #6D28D9 100%); color: #FFFFFF; font-size: 1.5rem; box-shadow: 0 8px 18px rgba(63, 32, 127, 0.25);">
+                                <i class="fa fa-book-reader"></i>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-1" style="color: #240E4A;">James Nigeria Bookshop</h4>
+                                <span class="text-muted small"><i class="fa fa-map-pin text-danger me-1"></i> Sabon Gari, Kano State</span>
+                            </div>
+                        </div>
+
+                        <div class="p-3 rounded-3 mb-4" style="background: #F9F7FD; border: 1px dashed #D6CBEE;">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="fa fa-map-marker-alt text-danger mt-1 fs-5"></i>
+                                <div>
+                                    <strong class="text-dark d-block mb-1">Store Address:</strong>
+                                    <p class="mb-0 text-secondary" style="font-size: 0.95rem; line-height: 1.5;">
+                                        83 Church Road, Fagge,<br>
+                                        Sabon Gari, Kano, Nigeria
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-auto pt-3 border-top d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <a href="https://www.google.com/maps/search/?api=1&query=83+Church+Road%2C+Fagge%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold" style="background-color: #3F207F; border-color: #3F207F;">
+                                <i class="fa fa-directions me-2"></i> Get Directions (Google Maps)
+                            </a>
+                            <a href="https://wa.me/+2349028763627?text=Hello%20BIPs,%20I%20would%20like%20to%20inquire%20about%20Bimbo%20Ilori%20books%20at%20James%20Nigeria%20Bookshop%20in%20Kano" target="_blank" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
+                                <i class="fab fa-whatsapp text-success me-1"></i> Inquire Stock
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Store 2: Challenge Bookshop -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 p-lg-5 position-relative overflow-hidden" style="background: #FFFFFF; border: 1px solid #E8E2F4 !important;">
+                        <div class="position-absolute top-0 end-0 p-3">
+                            <span class="badge px-3 py-1 rounded-pill" style="background: rgba(228, 181, 72, 0.15); color: #854D0E; font-weight: 600;">
+                                <i class="fa fa-check-circle text-success me-1"></i> Authorized Stockist
+                            </span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="rounded-4 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 58px; height: 58px; background: linear-gradient(135deg, #B45309 0%, #E4B548 100%); color: #FFFFFF; font-size: 1.5rem; box-shadow: 0 8px 18px rgba(228, 181, 72, 0.3);">
+                                <i class="fa fa-store"></i>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-1" style="color: #240E4A;">Challenge Bookshop</h4>
+                                <span class="text-muted small"><i class="fa fa-map-pin text-danger me-1"></i> Sani Abacha Way / Airport Rd, Kano</span>
+                            </div>
+                        </div>
+
+                        <div class="p-3 rounded-3 mb-4" style="background: #FDFBF7; border: 1px dashed #EAD8AE;">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="fa fa-map-marker-alt text-danger mt-1 fs-5"></i>
+                                <div>
+                                    <strong class="text-dark d-block mb-1">Store Address:</strong>
+                                    <p class="mb-0 text-secondary" style="font-size: 0.95rem; line-height: 1.5;">
+                                        27A Airport Rd, Sani Abacha Way,<br>
+                                        Sabon Gari, Kano 700213, Kano, Nigeria
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-auto pt-3 border-top d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <a href="https://www.google.com/maps/search/?api=1&query=27A+Airport+Rd%2C+Sani+Abacha+Way%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-warning rounded-pill px-4 py-2 fw-semibold text-dark">
+                                <i class="fa fa-directions me-2"></i> Get Directions (Google Maps)
+                            </a>
+                            <a href="https://wa.me/+2349028763627?text=Hello%20BIPs,%20I%20would%20like%20to%20inquire%20about%20Bimbo%20Ilori%20books%20at%20Challenge%20Bookshop%20in%20Kano" target="_blank" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
+                                <i class="fab fa-whatsapp text-success me-1"></i> Inquire Stock
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Helpful Callout Box -->
+            <div class="mt-5 p-4 rounded-4" style="background: #FFFFFF; border: 1px solid #ECE5F8; box-shadow: 0 4px 16px rgba(63, 32, 127, 0.04);">
+                <div class="row align-items-center g-3">
+                    <div class="col-md-8">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 44px; height: 44px; background: rgba(63, 32, 127, 0.1); color: #3F207F;">
+                                <i class="fa fa-question-circle fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1 text-dark">Looking for a specific title or need assistance?</h6>
+                                <p class="text-muted small mb-0">
+                                    When visiting either bookstore, ask the attendants for Bimbo Ilori's <strong>Life Purpose &amp; Personal Development (LPPD)</strong> series. You can also chat directly with our team for bulk orders or stock verification.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-md-end">
+                        <a href="https://wa.me/+2349028763627?text=Hello%20BIPs,%20I%20want%20to%20inquire%20about%20purchasing%20Bimbo%20Ilori%20books%20in%20Kano" target="_blank" class="btn btn-success rounded-pill px-4 py-2 fw-semibold">
+                            <i class="fab fa-whatsapp me-1"></i> Chat with Support
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- WALK-IN STORES SECTION END -->
 
     <!-- WHY READ LPPD BOOKS VALUE PILLARS SECTION -->
     <div class="container-fluid py-5" style="background-color: #F8F6FD; border-top: 1px solid #ECE7F6;">

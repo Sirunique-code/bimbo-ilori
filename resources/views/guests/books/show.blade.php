@@ -85,6 +85,58 @@
                                 @endif
                             </div>
                         </div>
+
+                        <!-- Walk-in Bookstore Purchase in Kano -->
+                        <div class="mt-4 p-4 rounded-4 border" style="background: linear-gradient(135deg, #FCFAFF 0%, #F5F0FD 100%); border-color: #E2D7F3 !important;">
+                            <div class="d-flex align-items-center gap-2 mb-2">
+                                <span class="badge bg-warning text-dark px-2 py-1 rounded-pill small fw-bold">
+                                    <i class="fa fa-store me-1"></i> Walk-In Stores
+                                </span>
+                                <span class="text-muted small fw-semibold">Available in Kano</span>
+                            </div>
+                            <h6 class="fw-bold text-dark mb-2" style="color: #240E4A !important;">
+                                Prefer to buy a physical copy in person?
+                            </h6>
+                            <p class="text-secondary small mb-3 lh-base">
+                                Bimbo Ilori's books are available at authorized walk-in bookstores in Kano:
+                            </p>
+                            <div class="row g-2 mb-3">
+                                <div class="col-sm-6">
+                                    <div class="p-3 rounded-3 bg-white border h-100 shadow-sm">
+                                        <strong class="d-block text-dark mb-1" style="font-size: 0.9rem;">
+                                            <i class="fa fa-map-marker-alt text-danger me-1"></i> James Nigeria Bookshop
+                                        </strong>
+                                        <p class="text-muted small mb-2 lh-sm">
+                                            83 Church Road, Fagge, Sabon Gari, Kano
+                                        </p>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=83+Church+Road%2C+Fagge%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary rounded-pill px-2 py-1 small" style="font-size: 0.76rem;">
+                                            <i class="fa fa-directions me-1"></i> Get Directions
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="p-3 rounded-3 bg-white border h-100 shadow-sm">
+                                        <strong class="d-block text-dark mb-1" style="font-size: 0.9rem;">
+                                            <i class="fa fa-map-marker-alt text-danger me-1"></i> Challenge Bookshop
+                                        </strong>
+                                        <p class="text-muted small mb-2 lh-sm">
+                                            27A Airport Rd, Sani Abacha Way, Sabon Gari, Kano
+                                        </p>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=27A+Airport+Rd%2C+Sani+Abacha+Way%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-warning text-dark rounded-pill px-2 py-1 small" style="font-size: 0.76rem;">
+                                            <i class="fa fa-directions me-1"></i> Get Directions
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 pt-1 border-top">
+                                <a href="{{ route('books.index') }}#walk-in-stores" class="text-primary small text-decoration-none fw-semibold">
+                                    <i class="fa fa-info-circle me-1"></i> View all bookstore locations &rarr;
+                                </a>
+                                <a href="https://wa.me/+2349028763627?text=Hello%20BIPs,%20I%20would%20like%20to%20confirm%20availability%20of%20{{ urlencode($book->title) }}%20at%20walk-in%20stores%20in%20Kano" target="_blank" class="text-success small text-decoration-none fw-semibold">
+                                    <i class="fab fa-whatsapp me-1"></i> Inquire Book Stock
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
