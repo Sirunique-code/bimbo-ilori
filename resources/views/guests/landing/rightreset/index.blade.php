@@ -722,7 +722,7 @@
                         <!-- Call-to-Action Button -->
                         <div class="mt-4">
                             <p>Send payment receipt to whatsapp:</p>
-                            <a href="https://wa.me/2349028763627" class="btn btn-success btn-lg">Send Receipt</a>
+                            <a href="javascript:void(0)" onclick="window.open('https://wa.me/' + atob('MjM0OTAyODc2MzYyNw==') + '?text=' + encodeURIComponent('Hello, I would like to submit my RightReset payment receipt.'), '_blank', 'noopener,noreferrer')" class="btn btn-success btn-lg">Send Receipt</a>
                         </div>
                     </div>
                 </div>

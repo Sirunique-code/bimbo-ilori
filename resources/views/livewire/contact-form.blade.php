@@ -6,6 +6,12 @@
     @endif
 
     <form wire:submit.prevent="sendMessage">
+        <!-- Anti-bot honeypot fields (hidden from human view) -->
+        <div style="display:none !important; visibility:hidden !important; opacity:0; position:absolute; left:-9999px;">
+            <input type="text" wire:model.defer="b_hp_name" tabindex="-1" autocomplete="off" value="">
+            <input type="text" wire:model.defer="website_url" tabindex="-1" autocomplete="off" value="">
+        </div>
+
         <div class="mb-3">
             <label for="name" class="form-label">First Name</label>
             <input type="text" id="firstName" class="form-control" wire:model="firstName">

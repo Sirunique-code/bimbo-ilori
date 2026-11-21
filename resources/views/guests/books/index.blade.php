@@ -1203,7 +1203,7 @@
                             <a href="https://www.google.com/maps/search/?api=1&query=83+Church+Road%2C+Fagge%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold" style="background-color: #3F207F; border-color: #3F207F;">
                                 <i class="fa fa-directions me-2"></i> Get Directions (Google Maps)
                             </a>
-                            <a href="https://wa.me/+2349028763627?text=Hello%20BIPs,%20I%20would%20like%20to%20inquire%20about%20Bimbo%20Ilori%20books%20at%20James%20Nigeria%20Bookshop%20in%20Kano" target="_blank" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
+                            <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPs, I would like to inquire about Bimbo Ilori books at James Nigeria Bookshop in Kano" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
                                 <i class="fab fa-whatsapp text-success me-1"></i> Inquire Stock
                             </a>
                         </div>
@@ -1245,7 +1245,7 @@
                             <a href="https://www.google.com/maps/search/?api=1&query=27A+Airport+Rd%2C+Sani+Abacha+Way%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-warning rounded-pill px-4 py-2 fw-semibold text-dark">
                                 <i class="fa fa-directions me-2"></i> Get Directions (Google Maps)
                             </a>
-                            <a href="https://wa.me/+2349028763627?text=Hello%20BIPs,%20I%20would%20like%20to%20inquire%20about%20Bimbo%20Ilori%20books%20at%20Challenge%20Bookshop%20in%20Kano" target="_blank" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
+                            <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPs, I would like to inquire about Bimbo Ilori books at Challenge Bookshop in Kano" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
                                 <i class="fab fa-whatsapp text-success me-1"></i> Inquire Stock
                             </a>
                         </div>
@@ -1270,7 +1270,7 @@
                         </div>
                     </div>
                     <div class="col-md-4 text-md-end">
-                        <a href="https://wa.me/+2349028763627?text=Hello%20BIPs,%20I%20want%20to%20inquire%20about%20purchasing%20Bimbo%20Ilori%20books%20in%20Kano" target="_blank" class="btn btn-success rounded-pill px-4 py-2 fw-semibold">
+                        <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPs, I want to inquire about purchasing Bimbo Ilori books in Kano" class="btn btn-success rounded-pill px-4 py-2 fw-semibold">
                             <i class="fab fa-whatsapp me-1"></i> Chat with Support
                         </a>
                     </div>

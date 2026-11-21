@@ -358,15 +358,15 @@
                         <p>
                             <i class="fab fa-whatsapp text-success me-2"></i>
                             <strong>WhatsApp:</strong>
-                            <a href="https://wa.me/2349028763627" target="_blank">Chat with us on WhatsApp</a>
+                            <a href="javascript:void(0)" data-secure-action="whatsapp">Chat with us on WhatsApp</a>
                         </p>
                         <p>
                             <i class="fa fa-phone text-primary me-2"></i>
-                            <strong>Call:</strong> +234 9028763627
+                            <strong>Call:</strong> <a href="javascript:void(0)" class="text-dark text-decoration-none" data-secure-action="call"><span class="b-bidi-rev">7263 678 209 432+</span></a>
                         </p>
                         <p>
                             <i class="fa fa-envelope text-primary me-2"></i>
-                            <strong>Email:</strong> iloribimbo59@gmail.com
+                            <strong>Email:</strong> <a href="javascript:void(0)" class="text-dark text-decoration-none" data-secure-action="email"><span class="b-bidi-rev">moc.liamg@95obmibiroli</span></a>
                         </p>
                     </div>
                 </div>

@@ -34,8 +34,7 @@
                         </div>
                         <div class="ms-3">
                             <h5 class="text-primary">Email</h5>
-                            <p class="mb-0"><a href="mailto:iloribimbo59@gmail.com"
-                                    class="text-dark">iloribimbo59@gmail.com</a></p>
+                            <p class="mb-0"><a href="javascript:void(0)" class="text-dark text-decoration-none" data-secure-action="email"><span class="b-bidi-rev">moc.liamg@95obmibiroli</span></a></p>
                         </div>
                     </div>
 
@@ -46,7 +45,7 @@
                         </div>
                         <div class="ms-3">
                             <h5 class="text-primary">Phone</h5>
-                            <p class="mb-0"><a href="tel:+2349028763627" class="text-dark">+234 902 876 3627</a></p>
+                            <p class="mb-0"><a href="javascript:void(0)" class="text-dark text-decoration-none" data-secure-action="call"><span class="b-bidi-rev">7263 678 209 432+</span></a></p>
                         </div>
                     </div>
                 </div>

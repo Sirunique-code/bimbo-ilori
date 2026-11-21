@@ -132,7 +132,7 @@
                                 <a href="{{ route('books.index') }}#walk-in-stores" class="text-primary small text-decoration-none fw-semibold">
                                     <i class="fa fa-info-circle me-1"></i> View all bookstore locations &rarr;
                                 </a>
-                                <a href="https://wa.me/+2349028763627?text=Hello%20BIPs,%20I%20would%20like%20to%20confirm%20availability%20of%20{{ urlencode($book->title) }}%20at%20walk-in%20stores%20in%20Kano" target="_blank" class="text-success small text-decoration-none fw-semibold">
+                                <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPs, I would like to confirm availability of {{ $book->title }} at walk-in stores in Kano" class="text-success small text-decoration-none fw-semibold">
                                     <i class="fab fa-whatsapp me-1"></i> Inquire Book Stock
                                 </a>
                             </div>

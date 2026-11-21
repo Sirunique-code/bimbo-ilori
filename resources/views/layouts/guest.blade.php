@@ -108,6 +108,18 @@
     <!-- Template Stylesheet -->
     <link href="{{ asset('assets/css/style.css') }}" rel="stylesheet">
 
+    <style>
+        .b-bidi-rev {
+            unicode-bidi: bidi-override !important;
+            direction: rtl !important;
+            display: inline-block !important;
+            user-select: text;
+        }
+        [data-secure-action] {
+            cursor: pointer;
+        }
+    </style>
+
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
     @livewireStyles
@@ -265,8 +277,8 @@ src="https://www.facebook.com/tr?id=1927742851377054&ev=PageView&noscript=1"
 
     @livewireScripts
 
-    <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/+2349028763627" target="_blank" class="whatsapp-float-button">
+    <!-- WhatsApp Floating Button (Scrape-Protected) -->
+    <a href="javascript:void(0)" class="whatsapp-float-button" data-secure-action="whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp">
         <img src="{{ asset('assets/img/whatsapp.png') }}" alt="WhatsApp">
     </a>
 
@@ -283,10 +295,10 @@ src="https://www.facebook.com/tr?id=1927742851377054&ev=PageView&noscript=1"
                      
                     <p class="mb-2"><i class="fa fa-globe me-2"></i> <a href="https://bimboilori.com"
                             class="text-light text-decoration-none">bimboilori.com</a></p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-2"></i> <a href="tel:+2349028763627"
-                            class="text-light text-decoration-none">+234 902 876 3627</a></p>
-                    <p class="mb-3"><i class="fa fa-envelope me-2"></i> <a href="mailto:iloribimbo59@gmail.com"
-                            class="text-light text-decoration-none">iloribimbo59@gmail.com</a></p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-2"></i> <a href="javascript:void(0)"
+                            class="text-light text-decoration-none" data-secure-action="call"><span class="b-bidi-rev">7263 678 209 432+</span></a></p>
+                    <p class="mb-3"><i class="fa fa-envelope me-2"></i> <a href="javascript:void(0)"
+                            class="text-light text-decoration-none" data-secure-action="email"><span class="b-bidi-rev">moc.liamg@95obmibiroli</span></a></p>
 
                    <div class="d-flex pt-3">
     <a class="btn btn-outline-light btn-social me-2"
@@ -638,6 +650,57 @@ src="https://www.facebook.com/tr?id=1927742851377054&ev=PageView&noscript=1"
             });
         });
     });
+    </script>
+
+    <!-- Anti-Scraping Protection for Contact Channels (Phone, Email, WhatsApp) -->
+    <script>
+    (function() {
+        var _p = 'KzIzNDkwMjg3NjM2Mjc=';
+        var _w = 'MjM0OTAyODc2MzYyNw==';
+        var _e = 'aWxvcmliaW1ibzU5QGdtYWlsLmNvbQ==';
+
+        window.launchSecureCall = function(e) {
+            if (e && e.preventDefault) e.preventDefault();
+            window.location.href = 'tel:' + atob(_p);
+        };
+
+        window.launchSecureEmail = function(e) {
+            if (e && e.preventDefault) e.preventDefault();
+            window.location.href = 'mailto:' + atob(_e);
+        };
+
+        window.launchSecureWhatsApp = function(e, customMsg) {
+            if (e && e.preventDefault) e.preventDefault();
+            var target = 'https://wa.me/' + atob(_w);
+            if (customMsg) {
+                target += '?text=' + encodeURIComponent(customMsg);
+            }
+            window.open(target, '_blank', 'noopener,noreferrer');
+        };
+
+        function bindSecureActions() {
+            document.querySelectorAll('[data-secure-action="call"]').forEach(function(el) {
+                el.onclick = function(e) { launchSecureCall(e); };
+            });
+
+            document.querySelectorAll('[data-secure-action="email"]').forEach(function(el) {
+                el.onclick = function(e) { launchSecureEmail(e); };
+            });
+
+            document.querySelectorAll('[data-secure-action="whatsapp"]').forEach(function(el) {
+                el.onclick = function(e) {
+                    var msg = el.getAttribute('data-prefill') || '';
+                    launchSecureWhatsApp(e, msg);
+                };
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', bindSecureActions);
+        } else {
+            bindSecureActions();
+        }
+    })();
     </script>
 </body>
 

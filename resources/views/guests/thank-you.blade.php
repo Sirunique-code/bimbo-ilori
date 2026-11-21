@@ -60,12 +60,12 @@
                                     href="https://creators.spotify.com/pod/show/bimbo-ilori" target="_blank">
                                     <i class="fab fa-spotify"></i>
                                 </a>
-                                <a class="btn btn-outline-dark btn-social" href="https://wa.me/+2349028763627"
-                                    target="_blank">
+                                <a class="btn btn-outline-dark btn-social" href="javascript:void(0)" data-secure-action="whatsapp"
+                                    title="WhatsApp">
                                     <i class="fab fa-whatsapp"></i>
                                 </a>
-                                <a class="btn btn-outline-dark btn-social" href="mailto:contact@bimboilori.com"
-                                    target="_blank">
+                                <a class="btn btn-outline-dark btn-social" href="javascript:void(0)" data-secure-action="email"
+                                    title="Email Us">
                                     <i class="fas fa-envelope"></i>
                                 </a>
                             </div>
