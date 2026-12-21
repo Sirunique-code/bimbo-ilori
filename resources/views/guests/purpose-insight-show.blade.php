@@ -1,5 +1,5 @@
 @php
-    $previewTitle = $insight->title . ' | Bimbo Ilori Purpose Insights';
+    $previewTitle = $insight->title . ' | Purpose Insights — BIPPs (Bimbo Ilori Purpose Programs)';
     $previewDescription = !empty($insight->opening_tip)
         ? Str::limit(strip_tags($insight->opening_tip), 200)
         : Str::limit(strip_tags($insight->content), 200);
@@ -147,7 +147,7 @@
     $rec = $categoryRecommendations[$insight->category] ?? [
         'type' => 'Books & Programs',
         'title' => 'Take Your Purpose Journey Further',
-        'description' => 'Explore Bimbo Ilori’s complete library of published books, coaching courses, and transformational life frameworks.',
+        'description' => 'Explore Bimbo Ilori’s complete library of 100+ published LPPD books (as well as the STC Book Series, exclusively for schools), coaching courses, and transformational life frameworks.',
         'url' => route('books.index'),
         'button_text' => 'Explore More Books & Resources',
         'secondary_url' => route('courses'),
@@ -160,6 +160,7 @@
 <x-guest-layout 
     :title="$previewTitle"
     :description="$previewDescription"
+    keywords="Purpose Insights, Bimbo Ilori, life purpose and clarity strategist in Nigeria, BIPPs, Bimbo Ilori Purpose Programs"
     :image="$previewImage"
     :url="$canonicalUrl"
     type="article"

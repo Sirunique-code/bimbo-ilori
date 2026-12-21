@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="About Kingswitbloc (KBloc) Consult | Purpose-Driven Capacity Building"
-    description="Discover the mission and frameworks behind Kingswitbloc Consult. We partner with healthcare, educational, corporate, and public institutions to build thriving cultures."
+    title="About Kingswitbloc (KBloc) Consult | Purpose-Driven Capacity Building — BIPPs"
+    description="Discover Kingswitbloc Consult under BIPPs (Bimbo Ilori Purpose Programs), led by Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, building clarity-driven cultures for institutions."
+    keywords="Kingswitbloc Consult, KBloc Consult Nigeria, Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, BIPPs, Bimbo Ilori Purpose Programs, institutional strategy Nigeria"
     image="{{ asset('assets/img/kbloc.jpg') }}"
 >
 <!-- About — Full Page -->
@@ -48,8 +49,8 @@
           only perform better but also transform the culture of the institutions they serve.
         </p>
         <p class="bimbo-paragraph">
-          Our founder, <span class="bimbo-founder">Abimbola Ilori</span>, is a Chartered Administrator,
-          Certified Life Purpose Coach, and trained Guidance Professional. With a unique blend of
+          Our founder, <span class="bimbo-founder">Abimbola (Bimbo) Ilori</span>, is a Chartered Administrator,
+          Life Purpose &amp; Clarity Strategist, and trained Guidance Professional anchoring <strong>BIPPs (Bimbo Ilori Purpose Programs)</strong>. With a unique blend of
           administrative expertise, coaching insight, and guidance principles, <span class="bimbo-founder">she</span>
           brings depth and balance to organizational development.
         </p>

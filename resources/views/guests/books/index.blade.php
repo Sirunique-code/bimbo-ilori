@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Books by Bimbo Ilori | Life Purpose & Personal Development Library"
-    description="Explore 100+ transformational books by Bimbo Ilori covering life purpose, faith, wellness, relationships, business, parenting, and leadership. Available in digital & paperback."
+    title="100+ Books by Bimbo Ilori | LPPD & STC Book Series — BIPPs"
+    description="Explore 100+ LPPD Books (Life Purpose & Personal Development) by Bimbo Ilori, as well as the STC (Students Transformation Companion) Book Series, exclusively for schools. Available in digital & paperback."
+    keywords="Books by Bimbo Ilori, 100+ transformational books, LPPD Books, STC Students Transformation Companion Book Series for schools, Life Purpose & Clarity Strategist in Nigeria, BIPPs, Bimbo Ilori Purpose Programs"
     image="{{ asset('assets/img/book-002.png') }}"
 >
     @php
@@ -721,10 +722,10 @@
                     </div>
 
                     <h1 class="display-4 fw-bold text-white mb-3" style="line-height: 1.15;">
-                        Life Purpose &amp; Personal Development Library
+                        Life Purpose &amp; Personal Development (LPPD) Library
                     </h1>
                     <p class="fs-5 text-white-50 mb-4" style="line-height: 1.6;">
-                        Authored by <strong>Bimbo Ilori</strong>, these works distill transformative spiritual truths, practical life frameworks, and clear leadership blueprints to help you walk with unwavering clarity and intentionality.
+                        Authored by <strong>Bimbo Ilori</strong> (Life Purpose &amp; Clarity Strategist and founder of <strong>BIPPs — Bimbo Ilori Purpose Programs</strong>), this <strong>100+</strong> volume collection features LPPD Books (Life Purpose &amp; Personal Development), as well as the <a href="/childdevelopment#stc-collections" class="text-warning text-decoration-underline fw-semibold">STC (Students Transformation Companion) Book Series</a>, exclusively for schools.
                     </p>
 
                     <!-- Real-Time Search Bar -->
@@ -766,7 +767,7 @@
         <div class="container">
             <div class="category-pill-scroll py-2">
                 <button type="button" class="category-pill-btn active" data-filter="all">
-                    <i class="fa fa-th-large"></i> All Series (64 Titles)
+                    <i class="fa fa-th-large"></i> All Series (100+ Titles)
                 </button>
                 <button type="button" class="category-pill-btn special-bundle-pill" data-filter="bundles">
                     <i class="fa fa-gift"></i> 🎁 Category Bundles (12 Packs)
@@ -1203,7 +1204,7 @@
                             <a href="https://www.google.com/maps/search/?api=1&query=83+Church+Road%2C+Fagge%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold" style="background-color: #3F207F; border-color: #3F207F;">
                                 <i class="fa fa-directions me-2"></i> Get Directions (Google Maps)
                             </a>
-                            <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPs, I would like to inquire about Bimbo Ilori books at James Nigeria Bookshop in Kano" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
+                            <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPPs, I would like to inquire about Bimbo Ilori books at James Nigeria Bookshop in Kano" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
                                 <i class="fab fa-whatsapp text-success me-1"></i> Inquire Stock
                             </a>
                         </div>
@@ -1245,7 +1246,7 @@
                             <a href="https://www.google.com/maps/search/?api=1&query=27A+Airport+Rd%2C+Sani+Abacha+Way%2C+Sabon+Gari%2C+Kano" target="_blank" rel="noopener noreferrer" class="btn btn-warning rounded-pill px-4 py-2 fw-semibold text-dark">
                                 <i class="fa fa-directions me-2"></i> Get Directions (Google Maps)
                             </a>
-                            <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPs, I would like to inquire about Bimbo Ilori books at Challenge Bookshop in Kano" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
+                            <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPPs, I would like to inquire about Bimbo Ilori books at Challenge Bookshop in Kano" class="btn btn-outline-secondary rounded-pill px-3 py-2 small">
                                 <i class="fab fa-whatsapp text-success me-1"></i> Inquire Stock
                             </a>
                         </div>
@@ -1264,13 +1265,13 @@
                             <div>
                                 <h6 class="fw-bold mb-1 text-dark">Looking for a specific title or need assistance?</h6>
                                 <p class="text-muted small mb-0">
-                                    When visiting either bookstore, ask the attendants for Bimbo Ilori's <strong>Life Purpose &amp; Personal Development (LPPD)</strong> series. You can also chat directly with our team for bulk orders or stock verification.
+                                    When visiting either bookstore, ask the attendants for Bimbo Ilori's <strong>LPPD Books (Life Purpose &amp; Personal Development)</strong>, as well as the <strong>STC (Students Transformation Companion) Book Series</strong>, exclusively for schools. You can also chat directly with our team for bulk orders or stock verification.
                                 </p>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-4 text-md-end">
-                        <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPs, I want to inquire about purchasing Bimbo Ilori books in Kano" class="btn btn-success rounded-pill px-4 py-2 fw-semibold">
+                        <a href="javascript:void(0)" data-secure-action="whatsapp" data-prefill="Hello BIPPs, I want to inquire about purchasing Bimbo Ilori books in Kano" class="btn btn-success rounded-pill px-4 py-2 fw-semibold">
                             <i class="fab fa-whatsapp me-1"></i> Chat with Support
                         </a>
                     </div>
@@ -1287,9 +1288,9 @@
                 <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold text-uppercase mb-2">
                     Transformative Reading
                 </span>
-                <h2 class="fw-bold text-dark mb-2" style="color: #240E4A !important;">Why Readers Choose LPPD Books</h2>
-                <p class="text-muted" style="max-width: 600px; margin: 0 auto;">
-                    Life Purpose &amp; Personal Development (LPPD) titles by Bimbo Ilori are meticulously structured to deliver clarity, conviction, and sustainable change.
+                <h2 class="fw-bold text-dark mb-2" style="color: #240E4A !important;">Why Readers Choose LPPD &amp; STC Books</h2>
+                <p class="text-muted" style="max-width: 720px; margin: 0 auto;">
+                    LPPD Books (Life Purpose &amp; Personal Development) by Bimbo Ilori, as well as the STC (Students Transformation Companion) Book Series, exclusively for schools, are meticulously structured to deliver clarity, conviction, and sustainable change.
                 </p>
             </div>
 

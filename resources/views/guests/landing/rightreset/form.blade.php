@@ -221,7 +221,7 @@ src="https://www.facebook.com/tr?id=2236429676815546&ev=PageView&noscript=1"
 <footer class="footer">
     <div class="container">
         <p>
-            &copy; 2025 Bimbo Ilori Programs. All rights reserved.
+            &copy; {{ date('Y') }} Bimbo Ilori Purpose Programs (BIPPs). All rights reserved.
             <span class="text-dark">
                 <a href="https://bimboilori.com/">www.bimboilori.com</a>
             </span> |

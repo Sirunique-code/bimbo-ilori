@@ -2,7 +2,7 @@
     <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
         <!-- Copyright -->
         <div class="footer-copyright small text-muted">
-            &copy; {{ now()->year }} <strong class="text-dark">Bimbo Ilori Programs</strong>. All rights reserved.
+            &copy; {{ now()->year }} <strong class="text-dark">BIPPs (Bimbo Ilori Purpose Programs)</strong>. All rights reserved.
         </div>
 
         <!-- Status & Date Indicator -->

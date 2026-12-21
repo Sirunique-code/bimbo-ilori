@@ -105,7 +105,7 @@
         <tr>
             <!-- Footer Section -->
             <td class="footer">
-            &copy; 2025 Bimbo Ilori Programs. All rights reserved. <span class="text-dark"><a
+            &copy; <?= date('Y') ?> Bimbo Ilori Purpose Programs (BIPPs). All rights reserved. <span class="text-dark"><a
             href="www.bimboilori.com">www.bimboilori.com</a></span></p>
             </td>
         </tr>

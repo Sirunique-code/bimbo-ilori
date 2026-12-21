@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Book a One-on-One Clarity & Strategy Session | Bimbo Ilori"
-    description="Book a private 1-on-1 coaching session with Bimbo Ilori. Gain clarity, confidence, and strategic direction for your life purpose, personal growth, and major transitions."
+    title="Book a One-on-One Clarity & Strategy Session | Bimbo Ilori — BIPPs"
+    description="Book a private 1-on-1 clarity and strategy coaching session with Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, through BIPPs (Bimbo Ilori Purpose Programs)."
+    keywords="book clarity session Nigeria, life purpose and clarity strategist in Nigeria, Bimbo Ilori, BIPPs, Bimbo Ilori Purpose Programs, 1-on-1 strategy coaching"
     image="{{ asset('assets/img/strategy.jpg') }}"
 >
 
@@ -23,7 +24,7 @@
         <div class="container">
             <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
                 <h6 class="section-title bg-white text-center text-primary px-3">Book a Session</h6>
-                <h1 class="mb-5">BIPs Clarity and Strategy Sessions</h1>
+                <h1 class="mb-5">BIPPs Clarity and Strategy Sessions</h1>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6 wow zoomIn" data-wow-delay="0.1s">

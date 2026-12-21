@@ -118,7 +118,7 @@
                         <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" alt="LinkedIn">
                     </a>
                 </div>
-                <p>&copy; 2025 Bimbo Ilori Programs. All rights reserved. <br>
+                <p>&copy; {{ date('Y') }} Bimbo Ilori Purpose Programs (BIPPs). All rights reserved. <br>
                 <a href="https://www.bimboilori.com">www.bimboilori.com</a></p>
             </td>
         </tr>

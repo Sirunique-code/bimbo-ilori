@@ -1,7 +1,8 @@
 <!-- Podcasts and Teachings Section -->
 <x-guest-layout 
-    title="Podcasts & Teachings by Bimbo Ilori | Spiritual & Personal Development"
-    description="Listen to BI deliver transformative insights on spiritual growth, life purpose actualization, and personal mastery. Available on Spotify, YouTube, and Amazon Music."
+    title="Podcasts & Teachings by Bimbo Ilori | BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Listen to Bimbo Ilori—Life Purpose & Clarity Strategist in Nigeria and founder of BIPPs (Bimbo Ilori Purpose Programs)—deliver insights on clarity, spiritual growth, and purpose."
+    keywords="Bimbo Ilori podcast, BIPPs podcast, life purpose and clarity strategist in Nigeria, Bimbo Ilori Purpose Programs, purpose actualization"
     image="{{ asset('assets/img/podcast.jpg') }}"
 >
     <div class="container-xxl py-5 bg-light">

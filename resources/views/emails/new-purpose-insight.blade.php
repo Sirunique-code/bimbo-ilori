@@ -14,7 +14,7 @@
                     <!-- Header -->
                     <tr>
                         <td style="background-color: #3F207F; padding: 30px; text-align: center;">
-                            <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: bold;">Bimbo Ilori Programs</h1>
+                            <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: bold;">BIPPs (Bimbo Ilori Purpose Programs)</h1>
                             <p style="color: #E4B548; margin: 5px 0 0 0; font-style: italic; font-size: 13px;">...Transforming Lives, Translating Purpose...</p>
                         </td>
                     </tr>
@@ -65,7 +65,7 @@
                             <p style="margin: 0 0 8px 0; color: #E4B548; font-style: italic;">...Principles, Purpose, Progress...</p>
                             <p style="margin: 0;">&copy; {{ date('Y') }} <a href="https://bimboilori.com" style="color: #ffffff; text-decoration: none;">bimboilori.com</a>. All rights reserved.</p>
                             <p style="margin: 10px 0 0 0; font-size: 11px; color: #777777;">
-                                You are receiving this because you subscribed to updates on Bimbo Ilori Programs.
+                                You are receiving this because you subscribed to updates on BIPPs (Bimbo Ilori Purpose Programs).
                             </p>
                         </td>
                     </tr>

@@ -12,7 +12,7 @@
                     <div class="col-lg-8">
                         <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-3" style="background: rgba(228, 181, 72, 0.15); border: 1px solid rgba(228, 181, 72, 0.35);">
                             <i class="bi bi-stars text-warning"></i>
-                            <span class="text-warning fw-bold small text-uppercase" style="letter-spacing: 0.05em;">Bimbo Ilori Programs &bull; Control Center</span>
+                            <span class="text-warning fw-bold small text-uppercase" style="letter-spacing: 0.05em;">BIPPs (Bimbo Ilori Purpose Programs) &bull; Control Center</span>
                         </div>
                         <h1 class="display-6 fw-extrabold text-white mb-2" style="letter-spacing: -0.02em;">Welcome Back, Super Admin!</h1>
                         <p class="text-white-50 fs-6 mb-4 col-md-11" style="line-height: 1.6;">

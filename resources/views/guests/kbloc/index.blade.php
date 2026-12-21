@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Kingswitbloc (KBloc) Consult | Organizational Strategy & Capacity Building"
-    description="Kingswitbloc Consult equips professionals and organizations for clarity, excellence, and lasting impact through tailored leadership, mentoring, and institutional training."
+    title="Kingswitbloc (KBloc) Consult | Organizational Strategy & Capacity Building — BIPPs"
+    description="Kingswitbloc Consult, the consulting arm of BIPPs (Bimbo Ilori Purpose Programs) led by Bimbo Ilori (Life Purpose & Clarity Strategist in Nigeria), equips professionals and institutions for clarity and lasting impact."
+    keywords="Kingswitbloc Consult, KBloc Consult Nigeria, organizational strategy Nigeria, capacity building, Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, BIPPs, Bimbo Ilori Purpose Programs"
     image="{{ asset('assets/img/strategy2.jpg') }}"
 >
     <!-- Hero Section -->
@@ -68,20 +69,20 @@
         <h2 class="bimbo-section-title">Meet the Lead Consultant</h2>
         <h4 class="bimbo-lead-name">Adm. Abimbola Ilori <span class="bimbo-lead-cred">FCIA</span></h4>
         <p class="bimbo-lead-subtitle">
-          Chartered Administrator | Certified Life Purpose Coach | Trained Guidance Professional
+          Chartered Administrator | Life Purpose &amp; Clarity Strategist | Trained Guidance Professional
         </p>
 
         <p class="bimbo-lead-text">
-          As the founder and Lead Consultant at Kingswitbloc Consult, Adm. Abimbola Ilori brings a 
-          unique blend of administrative expertise, coaching insight, and guidance training to 
+          As the founder and Lead Consultant at Kingswitbloc Consult under <strong>BIPPs (Bimbo Ilori Purpose Programs)</strong>, Adm. Abimbola Ilori brings a 
+          unique blend of administrative expertise, life purpose &amp; clarity strategy, and guidance training to 
           organizational development.
         </p>
 
         <p class="bimbo-lead-text">
           With extensive experience in leadership development, communication training, and 
           mentoring systems, Abimbola Ilori has designed and facilitated capacity-building programs 
-          for healthcare, education, corporate, and public service institutions. 
-          His approach is practical, holistic, and tailored, ensuring both professional competence 
+          for healthcare, education, corporate, and public service institutions across Nigeria. 
+          Her approach is practical, holistic, and tailored, ensuring both professional competence 
           and personal transformation.
         </p>
 

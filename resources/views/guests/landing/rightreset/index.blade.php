@@ -572,12 +572,12 @@
                     <img src="assets/img/introduction1.jpg" alt="Bimbo Ilori" class="img-fluid shadow-lg"
                         style="max-width: 250px;">
                 </div>
-                <h5 class="meet-title">Coach | Author | Purpose Strategist | Founder, ThriveForge</h5>
+                <h5 class="meet-title">Coach | Author | Life Purpose &amp; Clarity Strategist | Founder, BIPPs &amp; ThriveForge</h5>
                 <!-- Text Column -->
                 <div class="col-12 col-md-8">
                     {{-- <p class="lead mb-4">
                         <strong>Variable-Synced<br>Vision-Aligned</strong><br>
-                        Bimbo Ilori Programs (BIPs)
+                        Bimbo Ilori Purpose Programs (BIPPs)
                     </p>
                     <ul class="list-unstyled mb-4">
                         <li><i class="fas fa-check-circle me-2 accent-text"></i> KBloc Consults (consultation,
@@ -605,7 +605,7 @@
                         I know stability is possible, not just spiritually, but practically. <br><br>
 
                         That journey, one marked by structure, grace, and intentional obedience, is what fuels my
-                        passion today. I’ve authored over 35 books, (on life purpose and personal development), built
+                        passion today. I’ve authored 100+ books (on Life Purpose and Personal Development — LPPD Books, as well as the STC (Students Transformation Companion) Book Series, exclusively for schools), built
                         multiple businesses, and coached countless individuals into alignment, not because I’m perfect,
                         but because I’m proof that you don’t need to crash to be course-correct.
 
@@ -655,10 +655,9 @@
             <h2 class="section-title text-center">What you'll gain from me</h2>
             <p class="text-center lead mb-5">Explore valuable insights and resources from Coach Bimbo Ilori.</p>
             <ul class="knowledge-base-list list-unstyled">
-                <li><span class="check-icon"><i class="fas fa-check"></i></span> <em>Life Purpose and Personal
-                        Development Coach with years of impactful coaching experience</em></li>
-                <li><span class="check-icon"><i class="fas fa-check"></i></span> <em>Author of over 35
-                        transformational books, including Purpose Tiers and Built to Last</em></li>
+                <li><span class="check-icon"><i class="fas fa-check"></i></span> <em>Life Purpose &amp; Clarity Strategist in Nigeria with years of impactful coaching experience</em></li>
+                <li><span class="check-icon"><i class="fas fa-check"></i></span> <em>Author of 100+
+                        transformational books (LPPD Books, as well as the STC (Students Transformation Companion) Book Series, exclusively for schools), including Purpose Tiers and Built to Last</em></li>
                 <li><span class="check-icon"><i class="fas fa-check"></i></span> <em>Creator of the 5-V Anchors of
                         Purpose framework, helping hundreds discover and live out purpose</em></li>
                 <li><span class="check-icon"><i class="fas fa-check"></i></span> <em>Founder of ThriveForge and KBloc
@@ -843,7 +842,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Bimbo Ilori Programs. All rights reserved. <span class="text-dark">
+            <p>&copy; {{ date('Y') }} Bimbo Ilori Purpose Programs (BIPPs). All rights reserved. <span class="text-dark">
                     <!-- Social Media Icons 
                     <div class="d-flex justify-content-center mt-2 text-dark">
 

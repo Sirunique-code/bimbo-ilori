@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="School Partnership & Educator Capacity Building | BIPPs"
-    description="Partner with BIPPs to build intentional systems for schools: Develop the Learner (STC), Develop the Teacher, and Develop the Institution through whole-child frameworks."
+    title="School Partnership & Educator Capacity Building | BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Partner with BIPPs (Bimbo Ilori Purpose Programs) to build intentional systems for schools: Develop the Learner through the STC Book Series, Develop the Teacher, and Develop the Institution."
+    keywords="school partnership Nigeria, educator capacity building, STC Book Series exclusively for schools, Bimbo Ilori, BIPPs, Bimbo Ilori Purpose Programs, whole child development"
     image="{{ asset('assets/img/childpartner-ft-image.jpg') }}"
 >
 

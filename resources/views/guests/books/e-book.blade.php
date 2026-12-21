@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Free E-Book: The Art of Asking Well | Books by Bimbo Ilori"
-    description="Claim your complimentary copy of 'The Art of Asking Well' by Bimbo Ilori. Learn how to make irresistible requests and position yourself for life-changing results."
+    title="Free E-Book: The Art of Asking Well | Books by Bimbo Ilori — BIPPs"
+    description="Claim your complimentary copy of 'The Art of Asking Well' by Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria and founder of BIPPs (Bimbo Ilori Purpose Programs)."
+    keywords="The Art of Asking Well free ebook, Bimbo Ilori books, BIPPs, Bimbo Ilori Purpose Programs, life purpose and clarity strategist in Nigeria"
     image="{{ asset('assets/img/The-art-of-asking-well.jpg') }}"
 >
     <section class="py-5 bg-dark text-white">

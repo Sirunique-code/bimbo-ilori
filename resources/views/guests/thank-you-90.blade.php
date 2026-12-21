@@ -1,6 +1,6 @@
 <x-guest-layout 
-    title="Thank You — Session Confirmed | Bimbo Ilori Programs"
-    description="Your 90-minute strategy session with Bimbo Ilori has been received. Check your email for full booking details and meeting link."
+    title="Thank You — Session Confirmed | BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Your 90-minute strategy session with Bimbo Ilori (Life Purpose & Clarity Strategist) at BIPPs has been received. Check your email for full booking details and meeting link."
 >
     <div class="container-xxl py-5">
         <div class="container text-center">

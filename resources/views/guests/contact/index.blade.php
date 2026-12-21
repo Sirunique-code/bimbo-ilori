@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Contact Us | Connect with Bimbo Ilori Programs"
-    description="Get in touch with Bimbo Ilori Programs. Send inquiries about coaching sessions, books, speaking engagements, school partnerships, or programs."
+    title="Contact Us | Connect with BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Get in touch with BIPPs (Bimbo Ilori Purpose Programs) and Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria. Inquire about coaching, 100+ books, school partnerships, and consulting."
+    keywords="Contact Bimbo Ilori, BIPPs, Bimbo Ilori Purpose Programs, life purpose and clarity strategist in Nigeria, Kano bookstores, coaching inquiry Nigeria"
     image="{{ asset('assets/img/featured-image.jpg') }}"
 >
     <div class="container-xxl py-5">
@@ -20,11 +21,11 @@
                     <p class="mb-4">You can use the contact form to:</p>
                     <ul class="mb-4 ps-4">
                         <li>Share your feedback from any of the books by BI.</li>
-                        <li>Send in testimonials consequent to your interaction with the Bimbo Ilori Programs.</li>
+                        <li>Send in testimonials consequent to your interaction with BIPPs (Bimbo Ilori Purpose Programs).</li>
                         <li>Share feedback from the courses or Masterclasses.</li>
                         <li>Give your thoughts on the podcast on Spotify.</li>
-                        <li>Enquire about ongoing promotions on BIPs.</li>
-                        <li>Ask questions concerning BIPs.</li>
+                        <li>Enquire about ongoing promotions on BIPPs.</li>
+                        <li>Ask questions concerning BIPPs.</li>
                     </ul>
 
                     <div class="d-flex align-items-center mb-3">
@@ -109,11 +110,11 @@
     </div>
     
     
-    <!-- Partner with BIPs Section -->
+    <!-- Partner with BIPPs Section -->
 <section class="py-5 bg-light" id="partner">
   <div class="container">
     <div class="text-center mb-5">
-      <h2 class="fw-bold">✨ Partner with BIPs</h2>
+      <h2 class="fw-bold">✨ Partner with BIPPs</h2>
       <p class="text-muted">
         We invite you to join us in expanding reach and creating lasting transformation.
       </p>

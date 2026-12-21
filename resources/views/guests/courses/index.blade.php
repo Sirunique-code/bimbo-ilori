@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="ThriveForge Coaching & Courses | Bimbo Ilori Impact Programs"
-    description="Transformative coaching and courses across Life & Clarity, Family & Relationships, Personal Growth, and Leadership tracks. Discover and develop your purpose today."
+    title="ThriveForge Coaching & Courses | BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Transformative clarity and life purpose coaching by Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, under BIPPs (Bimbo Ilori Purpose Programs) across Life & Clarity, Family, Personal Growth, and Leadership tracks."
+    keywords="life purpose coaching Nigeria, clarity coaching, ThriveForge, Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, BIPPs, Bimbo Ilori Purpose Programs, personal development courses"
     image="{{ asset('assets/img/thriveforge-logo.png') }}"
 >
 
@@ -14,7 +15,7 @@
             <!-- The 5-V Anchors of Purpose -->
             <section class="text-center my-5" style="margin-top: -100px">
                 {{-- <h2 class="fw-bold">Enriching Lives, Enabling Purpose </h2> --}}
-                <p>BIPs (Bimbo Ilori Programs) is excited to offer a suite of innovative programs and services tailored
+                <p>BIPPs (Bimbo Ilori Purpose Programs) is excited to offer a suite of innovative programs and services tailored
                     to meet the unique needs of individuals and organizations.
                     Browse our programs and take the first step towards achieving your goals.</p>
             </section>
@@ -134,7 +135,7 @@
             <div class="container">
            
                 <div class="text-center mb-4">
-                    <h2 class="fw-bold">📅 Upcoming Events from <span class="text-primary">Bimbo Ilori Programs</span>
+                    <h2 class="fw-bold">📅 Upcoming Events from <span class="text-primary">Bimbo Ilori Purpose Programs (BIPPs)</span>
                     </h2>
                     <p class="text-muted">
                         Stay updated with all upcoming programs, workshops, and special events.

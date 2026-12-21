@@ -39,7 +39,7 @@ new #[Layout('layouts.auth')] class extends Component
                     </span>
                 </div>
                 <h1 class="auth-title mt-3">Welcome Back</h1>
-                <p class="auth-subtitle">Sign in to manage Bimbo Ilori programs and content</p>
+                <p class="auth-subtitle">Sign in to manage BIPPs (Bimbo Ilori Purpose Programs) content</p>
             </div>
 
             <!-- Session Status Alert -->
@@ -158,7 +158,7 @@ new #[Layout('layouts.auth')] class extends Component
         </div>
         <div class="text-center mt-3">
             <span class="text-white-50" style="font-size: 0.775rem;">
-                &copy; {{ date('Y') }} Bimbo Ilori Programs. All rights reserved.
+                &copy; {{ date('Y') }} Bimbo Ilori Purpose Programs (BIPPs). All rights reserved.
             </span>
         </div>
     </div>

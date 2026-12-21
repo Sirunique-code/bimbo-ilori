@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="About Bimbo Ilori (BI) | Life Purpose & Personal Development Coach"
-    description="Meet Bimbo Ilori (née Agoro) — author, educator, and personal development strategist dedicated to helping individuals and institutions discover purpose and lead with clarity."
+    title="About Bimbo Ilori (BI) | Life Purpose & Clarity Strategist in Nigeria — BIPPs"
+    description="Meet Bimbo Ilori (née Agoro) — Life Purpose & Clarity Strategist in Nigeria, author of 100+ books, and founder of BIPPs (Bimbo Ilori Purpose Programs), helping individuals and schools thrive."
+    keywords="Bimbo Ilori, life purpose and clarity strategist in Nigeria, Life Purpose & Clarity Strategist, BIPPs, Bimbo Ilori Purpose Programs, Chartered Administrator, LPPD Books, STC Book Series, ThriveForge, K-Bloc Consults"
     image="{{ asset('assets/img/strategy.jpg') }}"
 >
     <style>
@@ -23,7 +24,7 @@
             <!-- Introduction Section -->
             <section class="row align-items-center my-5 bg-light p-4">
                 <div class="col-md-6">
-                    <h2 class="fw-bold">My Journey to Becoming a Life Purpose & Personal Development Coach</h2>
+                    <h2 class="fw-bold">My Journey to Becoming a Life Purpose &amp; Clarity Strategist</h2>
                     <p>
                         I was a bright and outspoken child—always eager to read, write, and express my thoughts. My
                         parents nurtured me with love, education, and good values. That foundation mattered.
@@ -63,7 +64,7 @@
                         part of, earning me leadership roles wherever I went.
                     </p>
                     <p>
-                        Realizing my knack for systems and leadership, I pursued a Master’s in Business Administration
+                        Realizing my aptitude for systems and leadership, I pursued a Master’s in Business Administration
                         and eventually ventured into entrepreneurship—founding multiple businesses, including:
                     </p>
                     <ul>
@@ -117,27 +118,27 @@
                         organizational policies, letters of encouragement, personal reflections, and inspirations.
                     </p>
                     <p>
-                        Over time, these writings became the foundation of my published works, leading to over 45 book
-                        titles to date, under the generic term LPPD Books (Life Purpose and Personal Development). These
+                        Over time, these writings became the foundation of my published works, leading to <strong>100+</strong> book
+                        titles to date, under the generic term LPPD Books (Life Purpose and Personal Development), as well as the STC (Students Transformation Companion) Book Series, exclusively for schools. These
                         books have been transformational for many.
                     </p>
                     <p>
                         With my growing conviction in purpose-led living, I formalized my expertise by earning:
                     </p>
                     <ul>
-                        <li>✔ Certifications as a Life Purpose Coach</li>
+                        <li>✔ Certifications as a Life Purpose Coach &amp; Clarity Strategist</li>
                         <li>✔ Guidance Counseling Training</li>
                         <li>✔ Membership in the Chartered Administrators Guild</li>
                     </ul>
                     <p>
-                        Today, as an  Impact Entrepreneur and Purpose Strategist, I lead a holistic ecosystem of purpose-driven platforms,
+                        Today, as a <strong>Life Purpose &amp; Clarity Strategist</strong> in Nigeria and Impact Entrepreneur, I anchor <strong>BIPPs (Bimbo Ilori Purpose Programs)</strong>—leading a holistic ecosystem of purpose-driven platforms,
                         including:
                     </p>
                     <ul>
                         <li>✔ K-Bloc Consults – Consulting, Training & Advisory Services</li>
-                        <li>✔ ThriveForge – Coaching & Courses (Life Purpose Coaching)</li>
+                        <li>✔ ThriveForge – Coaching & Courses (Life Purpose &amp; Clarity Coaching)</li>
                         <li>✔ Kingswit Schools – Purpose-Aligned Education</li>
-                        <li>✔ KingswitBloc Publishers – LPPD Books publications</li>
+                        <li>✔ KingswitBloc Publishers – LPPD Books publications, as well as the STC (Students Transformation Companion) Book Series, exclusively for schools</li>
                         <li>✔ Podcasts & Teaching – Purpose-Driven Insights</li>
                     </ul>
                 </div>
@@ -199,8 +200,8 @@
 
                     <h3 class="fw-bold mt-4">Discover My Books</h3>
                     <p>
-                        Embark on a transformative journey with my collection of over 35 titles
-                        focused on Life Purpose and Personal Development:
+                        Embark on a transformative journey with my collection of <strong>100+</strong> titles
+                        focused on LPPD Books (Life Purpose and Personal Development), as well as the STC (Students Transformation Companion) Book Series, exclusively for schools:
                     </p>
                     <p class="mt-4 fw-bold"> <a href="{{ route('books.index') }} ">Get Books by BI here ⬇️ <br></a>
                         

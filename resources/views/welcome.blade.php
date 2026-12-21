@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Bimbo Ilori Programs | Life Purpose Coaching, Books & Personal Growth"
-    description="Empower yourself with expert life purpose coaching, 100+ transformational books, and impact programs designed to help you thrive with clarity and fulfillment."
+    title="Bimbo Ilori | Life Purpose & Clarity Strategist in Nigeria — BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Bimbo Ilori is a leading Life Purpose & Clarity Strategist in Nigeria and founder of BIPPs (Bimbo Ilori Purpose Programs) — offering clarity coaching, 100+ LPPD books, the STC Book Series exclusively for schools, and consulting."
+    keywords="life purpose and clarity strategist in Nigeria, Life Purpose & Clarity Strategist, Bimbo Ilori, BIPPs, Bimbo Ilori Purpose Programs, Life Purpose Coach Nigeria, Clarity Strategist Nigeria, LPPD Books, STC Students Transformation Companion, ThriveForge Coaching, Kingswitbloc Consults"
     image="{{ asset('assets/img/featured-image.jpg') }}"
 >
 
@@ -223,13 +224,9 @@
                 <!-- Welcome Message & Services (Right Side) -->
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
                     <h6 class="section-title bg-white text-primary pe-3">WELCOME TO BIPPs</h6>
-                    <h1 class="mb-4">Discover a World of Transformation & Growth</h1>
+                    <h1 class="mb-4">Bimbo Ilori Purpose Programs (BIPPs)</h1>
                     <p class="mb-4">
-                        At <strong>Bimbo Ilori Programs (BIPPs)</strong>, we are dedicated to equipping individuals with
-                        transformational resources for spiritual growth, personal development, and professional success.
-                        Whether you're here to explore my books, join ThriveForge’s purpose-driven coaching and
-                        programs, gain insights through <strong>K-Bloc Consults</strong>, or tune into my podcasts,
-                        you’re in the right place.
+                        At <strong>Bimbo Ilori Purpose Programs (BIPPs)</strong>—the institutional brand anchored by <strong>Bimbo Ilori</strong>, a leading <strong>Life Purpose &amp; Clarity Strategist in Nigeria</strong>—we are dedicated to equipping individuals, schools, and organizations with transformational frameworks for spiritual growth, personal development, and strategic clarity. Whether you're here to explore <strong>100+</strong> LPPD books, as well as the STC (Students Transformation Companion) Book Series, exclusively for schools, join ThriveForge’s purpose-driven coaching, gain strategic insight through <strong>K-Bloc Consults</strong>, or tune into BI's podcasts, you’re in the right place.
                     </p>
 
 
@@ -342,7 +339,7 @@
                             <p class="mb-1">
                                 <i class="fa fa-arrow-right text-primary me-2"></i><strong>Kingswitbloc Publications</strong>
                             </p>
-                            <small class="d-block">Bimbo Ilori Authored Books</small>
+                            <small class="d-block">100+ LPPD Books, as well as the STC (Students Transformation Companion) Book Series, exclusively for schools</small>
                         </div>
                         <div class="col-12 col-sm-6">
                             <p class="mb-1">
@@ -389,18 +386,12 @@
                 <!-- About Content Section -->
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
                     <h6 class="section-title bg-white text-start text-primary pe-3">BIMBO ILORI</h6>
-                    <h1 class="mb-4">Empowering You to Live with Purpose</h1>
+                    <h1 class="mb-4">Life Purpose &amp; Clarity Strategist in Nigeria</h1>
                     <p class="mb-4">
-                        BIPPs is anchored by <strong>Bimbo Ilori,</strong> an impact entrepreneur dedicated to life and
-                        purpose development.
-                        She is passionate about helping individuals break through limitations and design a
-                        fulfilling life. With years of experience in personal development, she has guided countless
-                        people toward clarity, confidence, and success.
+                        <strong>BIPPs (Bimbo Ilori Purpose Programs)</strong> is anchored by <strong>Bimbo Ilori</strong>, a leading <strong>Life Purpose &amp; Clarity Strategist</strong> and impact entrepreneur in Nigeria dedicated to life, purpose, and institutional development. She guides individuals, leaders, and organizations out of confusion into lasting clarity, confidence, and strategic alignment.
                     </p>
                     <p class="mb-4">
-                        Through transformative books, engaging online programs, and personalized coaching, she provides
-                        the tools and insights you need to navigate life’s challenges and achieve your dreams. Her
-                        mission is simple: to empower you to live intentionally and unlock your full potential.
+                        Through <strong>100+</strong> transformational LPPD books (as well as the STC (Students Transformation Companion) Book Series, exclusively for schools), ThriveForge coaching programs, and K-Bloc institutional consulting, she equips you with proven blueprints to live intentionally and fulfill your calling.
                     </p>
                     <div class="row gy-2 gx-4 mb-4">
                         <div class="col-sm-6">
@@ -461,7 +452,10 @@
         <div class="container">
             <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
                 <h6 class="section-title bg-white text-center text-primary px-3">Books</h6>
-                <h1 class="mb-5">Books by Bimbo Ilori</h1>
+                <h1 class="mb-3">100+ Books by Bimbo Ilori</h1>
+                <p class="text-muted mb-5 col-lg-8 mx-auto">
+                    Explore 100+ LPPD Books (Life Purpose &amp; Personal Development), as well as the STC (Students Transformation Companion) Book Series, exclusively for schools.
+                </p>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">

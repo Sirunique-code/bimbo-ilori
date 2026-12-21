@@ -1,6 +1,6 @@
 <x-guest-layout 
-    title="Events Calendar & Program Schedule | Bimbo Ilori Programs"
-    description="Stay updated with upcoming workshops, webinars, masterclasses, and events by Bimbo Ilori Programs. View dates and plan your participation."
+    title="Events Calendar & Program Schedule | BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Stay updated with upcoming workshops, webinars, masterclasses, and events by BIPPs (Bimbo Ilori Purpose Programs). View dates and plan your participation."
     image="{{ asset('assets/img/featured-image.jpg') }}"
 >
      <!-- Upcoming Events Section -->
@@ -8,7 +8,7 @@
             <div class="container">
                 <!-- Section Heading -->
                 <div class="text-center mb-4">
-                    <h2 class="fw-bold">📅 Upcoming Events from <span class="text-primary">Bimbo Ilori Programs</span>
+                    <h2 class="fw-bold">📅 Upcoming Events from <span class="text-primary">Bimbo Ilori Purpose Programs (BIPPs)</span>
                     </h2>
                     <p class="text-muted">
                         Stay updated with all upcoming programs, workshops, and special events.

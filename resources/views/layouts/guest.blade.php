@@ -17,10 +17,10 @@
     </script>
 
     @php
-        $pageTitle = strip_tags(!empty($title) ? $title : 'Bimbo Ilori Programs | Life Purpose Coaching, Books & Personal Growth');
-        $rawDescription = !empty($description) ? $description : 'Transform your life with Bimbo Ilori’s coaching, 100+ transformational books, and online programs. Discover your purpose, grow in leadership, and attain fulfillment.';
+        $pageTitle = strip_tags(!empty($title) ? $title : 'Bimbo Ilori | Life Purpose & Clarity Strategist in Nigeria — BIPPs (Bimbo Ilori Purpose Programs)');
+        $rawDescription = !empty($description) ? $description : 'Bimbo Ilori is a leading Life Purpose & Clarity Strategist in Nigeria and founder of BIPPs (Bimbo Ilori Purpose Programs) — offering clarity coaching, 100+ LPPD books, the STC Book Series exclusively for schools, and organizational consulting.';
         $pageDescription = Str::limit(preg_replace('/\s+/', ' ', strip_tags($rawDescription)), 220);
-        $pageKeywords = !empty($keywords) ? $keywords : 'Life Purpose, Coaching, Personal Development, Leadership, Books, Programs, Bimbo Ilori, Kingswitbloc, STC';
+        $pageKeywords = !empty($keywords) ? $keywords : 'life purpose and clarity strategist in Nigeria, Life Purpose & Clarity Strategist, Bimbo Ilori, BIPPs, Bimbo Ilori Purpose Programs, Life Purpose Coach in Nigeria, Clarity Coach Nigeria, Personal Development Strategist Nigeria, LPPD Books, STC Students Transformation Companion, ThriveForge Coaching, Kingswitbloc Consults';
         
         $rawImage = !empty($image) ? $image : asset('assets/img/featured-image.jpg');
         $pageImage = Str::startsWith($rawImage, ['http://', 'https://', '//']) ? $rawImage : asset($rawImage);
@@ -32,12 +32,14 @@
     <meta charset="utf-8">
     <title>{{ $pageTitle }}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="author" content="Bimbo Ilori">
+    <meta name="robots" content="index, follow">
     <meta name="keywords" content="{{ $pageKeywords }}">
     <meta name="description" content="{{ $pageDescription }}">
     <link rel="canonical" href="{{ $pageUrl }}">
 
     <!-- Open Graph Meta Tags (Specifically Formatted for WhatsApp & Social Media Previews) -->
-    <meta property="og:site_name" content="Bimbo Ilori Programs">
+    <meta property="og:site_name" content="BIPPs (Bimbo Ilori Purpose Programs)">
     <meta property="og:type" content="{{ $pageType }}">
     <meta property="og:title" content="{{ $pageTitle }}">
     <meta property="og:description" content="{{ $pageDescription }}">
@@ -72,16 +74,72 @@
     <script type="application/ld+json">
         {
           "@context": "https://schema.org",
-          "@type": "Organization",
-          "name": "Bimbo Ilori Programs",
-          "url": "https://www.bimboliori.com",
-          "logo": "https://bimboilori.com/assets/img/bi-logo-mini-full2.png",
-          "sameAs": [
-            "https://www.facebook.com/bimbo.a.ilori?mibextid=ZbWKwL",
-            "https://www.instagram.com/bimboilori_bi/"
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://bimboilori.com/#organization",
+              "name": "Bimbo Ilori Purpose Programs (BIPPs)",
+              "alternateName": "BIPPs",
+              "url": "https://bimboilori.com",
+              "logo": "https://bimboilori.com/assets/img/bi-logo-mini-full2.png",
+              "description": "BIPPs (Bimbo Ilori Purpose Programs) is the institutional brand founded by Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, offering clarity coaching, organizational consulting, 100+ LPPD books, and the STC Book Series exclusively for schools.",
+              "founder": {
+                "@id": "https://bimboilori.com/#bimbo-ilori"
+              },
+              "areaServed": {
+                "@type": "Country",
+                "name": "Nigeria"
+              },
+              "sameAs": [
+                "https://www.facebook.com/bimbo.a.ilori?mibextid=ZbWKwL",
+                "https://www.instagram.com/bimboilori_bi/",
+                "https://www.linkedin.com/in/bimbo-iiori",
+                "https://open.spotify.com/show/7iwYHW0a9gsFQeNRIQOErH?si=bOyVq0sWRaiPa5xlvjtrNA",
+                "https://www.youtube.com/@bippshub"
+              ]
+            },
+            {
+              "@type": "Person",
+              "@id": "https://bimboilori.com/#bimbo-ilori",
+              "name": "Bimbo Ilori",
+              "alternateName": ["BI", "Abimbola Ilori"],
+              "jobTitle": "Life Purpose & Clarity Strategist",
+              "description": "Bimbo Ilori is a renowned Life Purpose & Clarity Strategist in Nigeria, Chartered Administrator, author of 100+ LPPD books as well as the STC (Students Transformation Companion) Book Series exclusively for schools, and founder of BIPPs (Bimbo Ilori Purpose Programs).",
+              "url": "https://bimboilori.com/about",
+              "image": "https://bimboilori.com/assets/img/strategy.jpg",
+              "worksFor": {
+                "@id": "https://bimboilori.com/#organization"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "NG"
+              },
+              "knowsAbout": [
+                "Life Purpose Strategy",
+                "Clarity Coaching",
+                "Personal Development",
+                "Organizational Strategy",
+                "Leadership Development",
+                "Child and Student Development"
+              ],
+              "sameAs": [
+                "https://www.facebook.com/bimbo.a.ilori?mibextid=ZbWKwL",
+                "https://www.instagram.com/bimboilori_bi/",
+                "https://www.linkedin.com/in/bimbo-iiori"
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://bimboilori.com/#website",
+              "url": "https://bimboilori.com",
+              "name": "BIPPs (Bimbo Ilori Purpose Programs)",
+              "publisher": {
+                "@id": "https://bimboilori.com/#organization"
+              }
+            }
           ]
         }
-        </script>
+    </script>
 
     <!-- Favicon -->
     <link href="{{ asset('assets/img/favicon.png') }}" rel="icon">
@@ -215,7 +273,7 @@ src="https://www.facebook.com/tr?id=1927742851377054&ev=PageView&noscript=1"
                         </a>
 
                         <a class="dropdown-item" href="/childdevelopment#stc-collections">
-                            STC Series
+                            STC Book Series (Schools)
                         </a>
 
                         <a class="dropdown-item" href="{{ route('books.index') }}#walk-in-stores">
@@ -410,7 +468,7 @@ src="https://www.facebook.com/tr?id=1927742851377054&ev=PageView&noscript=1"
 
                 <li>
                     <a href="/childdevelopment#stc-collections" class="text-light text-decoration-none">
-                        <i class="fa fa-caret-right me-2"></i> STC Series
+                        <i class="fa fa-caret-right me-2"></i> STC Book Series (Schools)
                     </a>
                 </li>
 
@@ -472,7 +530,7 @@ src="https://www.facebook.com/tr?id=1927742851377054&ev=PageView&noscript=1"
             <div class="text-center py-3 border-top">
                 <p class="fst-italic" style="font-size: 0.7rem; color:#E4B548;">...Principles, Purpose, Progress...
                 </p>
-                <p class="mb-0">&copy; <a class="text-light text-decoration-none"
+                <p class="mb-0">&copy; {{ date('Y') }} <strong class="text-white">BIPPs (Bimbo Ilori Purpose Programs)</strong> &bull; <a class="text-light text-decoration-none"
                         href="https://bimboilori.com">bimboilori.com</a>. All Rights Reserved.</p>
             </div>
         </div>

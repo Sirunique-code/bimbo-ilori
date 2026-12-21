@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Student Transformation Companion (STC) | Child Development Framework"
-    description="A progressive child development framework equipping learners from childhood through adolescence with character, competence, clarity, and contribution for purposeful living."
+    title="STC (Students Transformation Companion) Book Series for Schools | BIPPs Child Hub"
+    description="Discover the STC (Students Transformation Companion) Book Series, exclusively for schools—a progressive child development framework by Bimbo Ilori & BIPPs (Bimbo Ilori Purpose Programs)."
+    keywords="STC Students Transformation Companion, STC Book Series for schools, child development Nigeria, Bimbo Ilori, BIPPs, Bimbo Ilori Purpose Programs, school character development"
     image="{{ asset('assets/img/stc-ft-image.jpg') }}"
 >
 
@@ -94,7 +95,7 @@
                     <div class="bi-credential-item"><span class="bi-check">✓</span> Educational Leader</div>
                     <div class="bi-credential-item"><span class="bi-check">✓</span> PGDE Holder</div>
                     <div class="bi-credential-item"><span class="bi-check">✓</span> Certified Guidance Counsellor</div>
-                    <div class="bi-credential-item"><span class="bi-check">✓</span> Life Purpose Development Expert</div>
+                    <div class="bi-credential-item"><span class="bi-check">✓</span> Life Purpose &amp; Clarity Strategist</div>
                     <div class="bi-credential-item"><span class="bi-check">✓</span> Author</div>
                     <div class="bi-credential-item"><span class="bi-check">✓</span> Parenting Advocate</div>
                 </div>

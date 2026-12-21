@@ -1,5 +1,5 @@
 @php
-    $pageTitle = $course->course_title . ' | ThriveForge Coaching by Bimbo Ilori';
+    $pageTitle = $course->course_title . ' | ThriveForge Coaching — BIPPs (Bimbo Ilori Purpose Programs)';
     $pageDescription = Str::limit(preg_replace('/\s+/', ' ', strip_tags($course->course_description)), 200);
     $pageImage = $course->course_image ? asset('storage/' . $course->course_image) : asset('assets/img/thriveforge-logo.png');
 @endphp
@@ -7,6 +7,7 @@
 <x-guest-layout 
     :title="$pageTitle"
     :description="$pageDescription"
+    keywords="ThriveForge Coaching, Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, BIPPs, Bimbo Ilori Purpose Programs"
     :image="$pageImage"
     :url="route('courses.show', $course->id)"
 >

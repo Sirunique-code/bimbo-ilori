@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Purpose Insights & Articles | Bimbo Ilori Programs"
-    description="Explore curated reflections, wisdom keys, and practical growth articles across 12 areas of purposeful living, faith, leadership, and personal development."
+    title="Purpose Insights & Articles | BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Explore purpose, clarity, leadership, and personal growth articles by Bimbo Ilori, Life Purpose & Clarity Strategist in Nigeria, published under BIPPs (Bimbo Ilori Purpose Programs)."
+    keywords="Purpose Insights, Bimbo Ilori articles, life purpose and clarity strategist in Nigeria, BIPPs, Bimbo Ilori Purpose Programs, personal development insights"
     image="{{ asset('assets/img/featured-image.jpg') }}"
 >
     @php

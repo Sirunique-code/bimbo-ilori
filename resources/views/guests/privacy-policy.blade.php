@@ -1,16 +1,16 @@
 <x-guest-layout 
-    title="Privacy Policy | Bimbo Ilori Programs (BIPs)"
-    description="Read the privacy policy for Bimbo Ilori Programs. Understand how we collect, protect, and handle your personal data across all our platforms and services."
+    title="Privacy Policy | BIPPs (Bimbo Ilori Purpose Programs)"
+    description="Read the privacy policy for BIPPs (Bimbo Ilori Purpose Programs). Understand how we collect, protect, and handle your personal data across all our platforms and services."
     image="{{ asset('assets/img/featured-image.jpg') }}"
 >
     <div style="margin-top: 50px"></div>
     <div class="container">
                 
-        <h1>Privacy Policy for Bimbo Ilori Programs (BIPs)</h1>
+        <h1>Privacy Policy for BIPPs (Bimbo Ilori Purpose Programs)</h1>
         <p><strong>Effective Date:</strong> May, 2025</p>
 
         <div class="section">
-            <p>At Bimbo Ilori Programs (BIPs), we value your trust and are committed to protecting your personal
+            <p>At BIPPs (Bimbo Ilori Purpose Programs), we value your trust and are committed to protecting your personal
                 information. This Privacy Policy explains how we collect, use, and protect your data across all our
                 digital platforms, training programs, assessments, courses, and coaching services.</p>
         </div>

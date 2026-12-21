@@ -1,6 +1,7 @@
 <x-guest-layout 
-    title="Testimonials & Quotes Gallery | Bimbo Ilori Programs"
-    description="See what clients, readers, and organizations are saying about Bimbo Ilori's coaching, transformational books, and life-changing impact programs."
+    title="Testimonials & Quotes Gallery | BIPPs (Bimbo Ilori Purpose Programs)"
+    description="See what clients, schools, readers, and organizations say about Bimbo Ilori (Life Purpose & Clarity Strategist in Nigeria) and BIPPs (Bimbo Ilori Purpose Programs)."
+    keywords="Bimbo Ilori reviews, testimonials, life purpose and clarity strategist in Nigeria, BIPPs, Bimbo Ilori Purpose Programs"
     image="{{ asset('assets/img/testimonialbg.jpg') }}"
 >
     <!-- Testimonials Section -->
